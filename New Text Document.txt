@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <tittle>Hostel life</tittle>
+</head>
+<body>
+<img src="image.jpg">
+    <h1>Hostel Life</h1>
+    <p>
+        Hostel life is an exciting and memorable phase in every student's life. It teaches us how to live independently, make new friends, and manage our responsibilities. From late-night chats to shared meals and study sessions, hostel life is full of unforgettable experiences that help us grow personally and socially.
+    </p>
+<h1>Food Time Table</h1>
+<table>
+    <tr bgcolor="yellow">
+        <th>Day</th>
+        <th>Break fast</th>
+        <th>Lunch</th>
+        <th>Dinner</th>
+    </tr>
+    <tr bgcolor="lightgrey">
+        <td>Monday</td>
+        <td>idli,sambar</td>
+        <td>rice,dal,veg curry</td>
+        <td>chapati,panner curry</td>
+    </tr>
+    <tr bgcolor="lightgray">
+        <td>Tuesday</td>
+        <td>pulav</td>
+        <td>rice,sambar</td>
+        <td>chiken,rice,banana</td>
+    </tr>
+    <tr bgcolor="lightgray">
+        <td>Wednesday</td>
+        <td>chow chow bath</td>
+        <td>rice,sambar</td>
+        <td>chapati,rice,sambar,egg</td>
+    </tr>
+    <tr bgcolor="lightgray">
+        <td>Thursday</td>
+        <td>tomatobath</td>
+        <td>rice,sambar</td>
+        <td>rice,sambar,egg</td>
+    </tr>
+    <tr bgcolor="lightgray">
+         <td>Friday</td>
+         <td>pulihogre</td>
+         <td>rice,sambar</td>
+         <td>rice,sambar,banana</td>
+    </tr>
+    <tr bgcolor="lightgray">
+          <td>Saturday</td>
+          <td>chitrana</td>
+          <td>rice,sambar</td>
+          <td>rice,sambar,egg</td>
+    </tr>
+    <tr bgcolor="lightgray">
+          <td>Sunday</td>
+          <td>dosa,chatny</td>
+          <td>rice,sambar</td>
+          <td>rice,sambar,banana</td>
+    </tr>
+
+</table>
+</body>
+</html>
